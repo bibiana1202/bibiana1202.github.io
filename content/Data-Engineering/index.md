@@ -1,6 +1,6 @@
 ---
 title: Data Engineering
-date: 2026-12-14
+date: "2026-12-15T09:52:29.935+09:00"
 tags:
   - data-engineering
 draft: false
@@ -17,4 +17,4 @@ draft: false
 - Streaming
 - Cloud Data Platform
 
-[[../index|홈으로]]
+[[index|홈으로]]
